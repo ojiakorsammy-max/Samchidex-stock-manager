@@ -1,0 +1,1 @@
+# Samchidex-stock-manager
